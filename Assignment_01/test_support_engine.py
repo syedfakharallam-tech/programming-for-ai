@@ -1,4 +1,4 @@
-from support_engine import classify_support,formate_message
+from support_engine import classify_support
 
 assert classify_support(59.9,90,0)=="High priority"
 assert classify_support(60,90,4)=="High priority"

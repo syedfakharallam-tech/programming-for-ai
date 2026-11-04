@@ -1,0 +1,10 @@
+patient_id,age,heart_rate,department
+P1001,45,78,General Medicine
+P1002,,88,Gen Med
+P1003,67,missing,Cardiology
+P1003,67,missing,Cardiology
+P1004,130,86,Neurology
+P1005,34,70, General-Med
+P1006,72,60,General Med
+P1007,-5,55,Orthopedics
+P1008,54,89,Cardio

@@ -1,0 +1,15 @@
+{
+    "row_count": 9,
+    "column_count": 4,
+    "missing_values": {
+        "patient_id": 0,
+        "age": 1,
+        "heart_rate": 2,
+        "department": 0
+    },
+    "exact_duplicates": 1,
+    "invalid_values": {
+        "age": 2,
+        "heart_rate": 0
+    }
+}

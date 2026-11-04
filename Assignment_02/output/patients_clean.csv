@@ -1,0 +1,9 @@
+patient_id,age,heart_rate,department,age_imputed,heart_rate_imputed
+P1001,45.0,78.0,General Medicine,False,False
+P1002,54.0,88.0,General Medicine,True,False
+P1003,67.0,78.0,Cardiology,False,True
+P1004,54.0,86.0,Neurology,True,False
+P1005,34.0,70.0, General-Med,False,False
+P1006,72.0,60.0,General Medicine,False,False
+P1007,54.0,55.0,Orthopedics,True,False
+P1008,54.0,89.0,Cardiology,False,False

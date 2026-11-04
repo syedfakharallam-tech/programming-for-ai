@@ -1,0 +1,20 @@
+[
+    {
+        "experiment_id": 101,
+        "model_name": "Classifier1",
+        "dataset_name": "dataset 1",
+        "accuracy": 0.5
+    },
+    {
+        "experiment_id": 102,
+        "model_name": "Classifier2",
+        "dataset_name": "dataset 2",
+        "accuracy": 0.6
+    },
+    {
+        "experiment_id": 103,
+        "model_name": "Classifier3",
+        "dataset_name": "dataset 3",
+        "accuracy": 0.7
+    }
+]

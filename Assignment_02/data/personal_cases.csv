@@ -1,0 +1,4 @@
+case_id,patient_id,age,heart_rate,department
+C1,PC001,29,72,General Medicine
+C2,PC002,,missing,Gen Med
+C3,PC003,140,250,Cardio
