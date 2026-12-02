@@ -9,8 +9,11 @@ requires-python = ">=3.13"
 dependencies = [
     "matplotlib>=3.11.2",
     "numpy>=2.5.3",
+    "opencv-python>=5.1.0.95",
     "pandas>=3.0.6",
+    "preprocessing>=0.1.13",
     "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
 ]
 
 [project.scripts]
