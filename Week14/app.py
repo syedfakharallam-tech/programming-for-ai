@@ -36,4 +36,4 @@ if st.button("Predict digit"):
     st.success(f"Predicted digit: {predicted_digit}")
     st.write("Recorded label:", int(y_test[index]))
 
-st.caption("Teaching demo using held-out Digits images. Predictions can be wrong.")
+st.caption("Teaching using held-out Digits images. Predictions can be wrong.")
