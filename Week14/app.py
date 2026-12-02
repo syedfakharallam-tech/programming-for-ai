@@ -71,13 +71,16 @@ def load_held_out():
 
 def class_scores(pipeline, row):
     """Return a probability-like score per class, or None if unavailable."""
-    if hasattr(pipeline, "predict_proba"):
+    try:
         return pipeline.predict_proba(row)[0]
-    if hasattr(pipeline, "decision_function"):
+    except Exception:
+        pass
+    try:
         d = pipeline.decision_function(row)[0]
         e = np.exp(d - d.max())
         return e / e.sum()
-    return None
+    except Exception:
+        return None
 
 
 def upscale(img_8x8, factor=32):
